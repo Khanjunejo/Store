@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Page</title>
+<style>
+
+body{
+font-family: Arial;
+background:black;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.order-box{
+background:#1e1e1e;
+padding:30px;
+border-radius:10px;
+display:flex;
+flex-direction:column;
+gap:10px;
+width:300px;
+}
+
+.order-box input{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:orange;
+border:none;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="order-box">
+
+<h2>Enter Order Details</h2>
+
+<input type="text" placeholder="Your Name" id="name">
+<input type="text" placeholder="Phone Number" id="phone">
+<input type="text" placeholder="City / Location" id="city">
+<input type="text" placeholder="Coupon Code" id="coupon">
+
+<button onclick="confirmOrder()">Confirm Order</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+function confirmOrder(){
+
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let city=document.getElementById("city").value;
+
+if(name && phone && city){
+
+document.getElementById("result").innerHTML="<span style='font-size:80px;'>🖕🖕</span>";
+
+}else{
+
+alert("Please fill all details");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
